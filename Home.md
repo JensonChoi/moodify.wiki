@@ -5,14 +5,17 @@
 # HOW TO USE THE APP
 
 ### LOGIN
+Initially, upon deploying the application, users are taken to a login page. They are then redirected to Spotify's authentication in order to log in - this will allow the application to create playlists based on their previous listening history as well as favorite artists. 
 ![0DFC761E-E345-4050-907A-F63AA3A10171_1_105_c](https://user-images.githubusercontent.com/33337211/226210565-517a5d86-b5af-4009-85b5-f5baf40d3f37.jpeg)
 
 ![B390DA4F-B8C1-41AC-AE2C-9D4EE98283A8_1_105_c](https://user-images.githubusercontent.com/33337211/226210519-2734a0eb-bee3-4fc5-b2e6-ea6393a66e56.jpeg)
 
 ### GENERATE PLAYLIST
+Utilizing the Navigation Bar at the top, they're able to traverse to the "Generate" page. The user is able to submit a mood into the form and the backend will utilize Spotify to create a personalized playlist based on the mood. 
 ![C499DF22-200B-44E9-A0A2-8D2D0F7FAC79_1_105_c](https://user-images.githubusercontent.com/33337211/226210273-fbf2a5a8-c355-4e88-aabb-e63fe7d13b04.jpeg)
 
 ### DISPLAY AND ADD TO SPOTIFY
+The tracks within the playlist are then generated along with AI-generated album art. From there, the user has the ability to either add the playlist to their Spotify library - as reflected below - or choose to generate another playlist. 
 ![BAE38F5E-2BF3-4DFE-ADE2-802EBB917E62_1_105_c](https://user-images.githubusercontent.com/33337211/226210281-edb804d1-7fcb-47d8-af1c-205249d54ca4.jpeg)
 
 ![306BF8CF-D918-4B16-8DBE-EC9FE9095440_1_105_c](https://user-images.githubusercontent.com/33337211/226210294-8b1a0263-ea5e-4847-9f4d-58eab2e40aca.jpeg)
