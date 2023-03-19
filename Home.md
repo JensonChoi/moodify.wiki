@@ -7,6 +7,8 @@ In order to start the backend locally, there are several steps listed below:
 1. Change the directory to the server using the command "cd server"
 2. Install node modules using the command "npm install"
 3. Create a .env file within the server
+***
+
 3. Create a project on the [Spotify Developer Portal](https://developer.spotify.com/dashboard/)
 > Set up Spotify Credentials:
 > > Put your CLIENT_ID and CLIENT_SECRET within your .env file
