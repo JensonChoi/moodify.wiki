@@ -1,4 +1,34 @@
 # HOW IT WORKS
+### AUTHENTICATION
+Upon being taken to the initial login page, there is a button that redirects users to the Spotify authentification page where the user is able to enter their Spotify login details. This also utilizes the login endpoint within the backend before redirecting to the callback endpoint. Within this function, the program requests the refresh and access tokens upon verifying state parameters allowing the tokens to later be utilized to access the Spotify Web API. 
+
+### <img width="407" alt="Screen Shot 2023-03-19 at 4 11 14 PM" src="https://user-images.githubusercontent.com/33337211/226215628-69c2fc20-5920-462c-97a3-5af0a56fc513.png">
+
+### PLAYLIST GENERATION
+Within the "generate" page of the frontend, a MoodForm component is utilized. This component contains a React form that upon entry of a mood and submission, will generate a personal playlist for the user. It utilizes the endpoint personal_generate. The endpoint's function will utilize the access token to gain the user's seed artists utilizing the Spotify Web API's getMyTopArtists(). Then, the seed artists, the seed genre - the mood, and the maximum number of songs are passed to getRecommendations() of the Spotify Web API to generate a JSON containing a list of 20 tracks based on the mood. This information is passed from the MoodForm component to the Results page in which a React table is utilized to parse and display the relevant info of each track including album art, song title, artists, album name, and duration.
+
+### <img width="352" alt="Screen Shot 2023-03-19 at 4 10 45 PM" src="https://user-images.githubusercontent.com/33337211/226215611-d2ba21ce-067c-42b8-8564-aab6e1da4ef9.png">
+
+### <img width="530" alt="Screen Shot 2023-03-19 at 4 11 41 PM" src="https://user-images.githubusercontent.com/33337211/226215659-17943b7f-d426-4625-97b5-eb7c39e8e53f.png">
+
+### PLAYLIST ART GENERATION
+When displaying the playlist on the Results page, the playlist cover is also generated utilizing an AI art generator. Within the MoodForm component, Axios is utilized to send a post request to the generate_art endpoint specifying the mood. This utilizes Open AI API's function createImage() to create unique album art based on the mood. This URI is parsed and eventually passed to the Results page. 
+
+### <img width="499" alt="Screen Shot 2023-03-19 at 4 12 13 PM" src="https://user-images.githubusercontent.com/33337211/226215687-a1501021-a5cf-4da1-957e-da7f8009c25e.png">
+
+### <img width="358" alt="Screen Shot 2023-03-19 at 4 12 41 PM" src="https://user-images.githubusercontent.com/33337211/226215700-5ee5b047-662f-4ad6-9fcf-8299d78c947b.png">
+
+### ADDING TO SPOTIFY PLAYLIST
+After the playlist is displayed on the Results page, there is the option of adding it to a user's Spotify library. In order to do so, the frontend utilizes Axios to pass the name, description, and track URIs to the save_playlist endpoint. Within this function, the Spotify Web API's function createPlaylist() is called to create a playlist and produces a playlist ID. The Spotify Web API function addTrackstoPlaylist() is then called to add each of the tracks to the newly generated playlist.
+
+### <img width="476" alt="Screen Shot 2023-03-19 at 4 13 31 PM" src="https://user-images.githubusercontent.com/33337211/226215742-c7a4664f-21af-4549-900e-446017f3bebe.png">
+
+### <img width="495" alt="Screen Shot 2023-03-19 at 4 13 51 PM" src="https://user-images.githubusercontent.com/33337211/226215759-4b37f0a3-52b8-45ec-8a4f-188890dfe3af.png">
+
+### NAVIGATION
+As for navigation between the pages, a React router is utilized. A NavBar component is created specifying each of the potential routes. 
+
+### <img width="450" alt="Screen Shot 2023-03-19 at 4 14 17 PM" src="https://user-images.githubusercontent.com/33337211/226215779-9910baac-e367-4d05-aadf-cd5871ec48a1.png">
 
 # HOW TO INSTALL/DEPLOY
 ### FRONTEND
