@@ -4,7 +4,7 @@
 
 
 # HOW TO USE THE APP
-### LOGIN
+## LOGIN
 Upon deploying the application, users are taken to a login page within Moodify. Upon pressing the login button, they are redirected to Spotify's authentification. Providing access to their Spotify account allows the application to create customized playlists based on the user's listening history. 
 
 ![0DFC761E-E345-4050-907A-F63AA3A10171_1_105_c](https://user-images.githubusercontent.com/33337211/226210565-517a5d86-b5af-4009-85b5-f5baf40d3f37.jpeg)
