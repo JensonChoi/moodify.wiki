@@ -9,17 +9,14 @@ In order to start the backend locally, there are several steps listed below:
 3. Create a .env file within the server
 3. Create a project on the [Spotify Developer Portal](https://developer.spotify.com/dashboard/)
 > Set up Spotify Credentials:
-> > Put your CLIENT_IC and CLIENT_SECRET within your .env file
+> > Put your CLIENT_ID and CLIENT_SECRET within your .env file
 > > Add [http://localhost:8888/callback/](http://localhost:8888/callback/) as a redirect URI in the settings of your project
 4. Set up OpenAI credentials:
 > Login/sign up to [platform.openai.com](http://platform.openai.com)
 > Go to Personal > View API Keys > Create new secret key
 > Add OPEN_API_KEY={secret key} to the .env file
 > > Your .env file should look like this:
-> > > CLIENT_ID={your Spotify Client ID}
-> > > CLIENT_SECRET={your Spotify Client Secret}
-> > > OPEN_API_KEY={your Open AI API Key}
-> > > ENVIRONMENT=local
+> > > ![205EF5F2-1575-4DC6-8335-9BE37F05944C_4_5005_c](https://user-images.githubusercontent.com/33337211/226211855-f77fe33d-e95d-487f-9c1b-b67f4d076aee.jpeg)
 5. Start the server with the command "node app.js
 
 
