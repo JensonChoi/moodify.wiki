@@ -4,11 +4,9 @@
 ### FRONTEND
 ### BACKEND
 In order to start the backend locally, there are several steps listed below:
-1. Change the directory to the server using the command "cd server"
-2. Install node modules using the command "npm install"
-3. Create a .env file within the server
-***
-
+1. Change the directory to the server using `cd server` 
+2. Run `npm install` to install the relevant node modules
+3. Create a `.env` file within the server
 3. Create a project on the [Spotify Developer Portal](https://developer.spotify.com/dashboard/)
 > Set up Spotify Credentials:
 > > Put your CLIENT_ID and CLIENT_SECRET within your .env file
@@ -19,7 +17,7 @@ In order to start the backend locally, there are several steps listed below:
 > Add OPEN_API_KEY={secret key} to the .env file
 > > Your .env file should look like this:
 > > > ![205EF5F2-1575-4DC6-8335-9BE37F05944C_4_5005_c](https://user-images.githubusercontent.com/33337211/226211855-f77fe33d-e95d-487f-9c1b-b67f4d076aee.jpeg)
-5. Start the server with the command "node app.js
+5. Run `node app.js` to start the server
 
 
 # HOW TO USE THE APP
