@@ -1,10 +1,30 @@
 # HOW IT WORKS
 
 # HOW TO INSTALL/DEPLOY
+### FRONTEND
+### BACKEND
+In order to start the backend locally, there are several steps listed below:
+1. Change the directory to the server using the command "cd server"
+2. Install node modules using the command "npm install"
+3. Create a .env file within the server
+3. Create a project on the [Spotify Developer Portal](https://developer.spotify.com/dashboard/)
+> Set up Spotify Credentials:
+> > Put your CLIENT_IC and CLIENT_SECRET within your .env file
+> > Add [http://localhost:8888/callback/](http://localhost:8888/callback/) as a redirect URI in the settings of your project
+4. Set up OpenAI credentials:
+> Login/sign up to [platform.openai.com](http://platform.openai.com)
+> Go to Personal > View API Keys > Create new secret key
+> Add OPEN_API_KEY={secret key} to the .env file
+> > Your .env file should look like this:
+> > > CLIENT_ID={your Spotify Client ID}
+> > > CLIENT_SECRET={your Spotify Client Secret}
+> > > OPEN_API_KEY={your Open AI API Key}
+> > > ENVIRONMENT=local
+5. Start the server with the command "node app.js
 
 
 # HOW TO USE THE APP
-## LOGIN
+### LOGIN
 Upon deploying the application, users are taken to a login page within Moodify. Upon pressing the login button, they are redirected to Spotify's authentification. Providing access to their Spotify account allows the application to create customized playlists based on the user's listening history. 
 
 ![0DFC761E-E345-4050-907A-F63AA3A10171_1_105_c](https://user-images.githubusercontent.com/33337211/226210565-517a5d86-b5af-4009-85b5-f5baf40d3f37.jpeg)
