@@ -2,19 +2,25 @@
 
 # HOW TO INSTALL/DEPLOY
 ### FRONTEND
+In order to start the frontend locally:
+1. Run `npm install` to install node modules
+2. Create a `.env` file at the root directory
+> Within the file, add `REACT_APP_ENVIRONMENT=local`
+3. Run `npm start`
+
 ### BACKEND
-In order to start the backend locally, there are several steps listed below:
+In order to start the backend locally:
 1. Change the directory to the server using `cd server` 
 2. Run `npm install` to install the relevant node modules
-3. Create a `.env` file within the server
+3. Create a `.env` file 
 3. Create a project on the [Spotify Developer Portal](https://developer.spotify.com/dashboard/)
 > Set up Spotify Credentials:
-> > Put your CLIENT_ID and CLIENT_SECRET within your .env file
-> > Add [http://localhost:8888/callback/](http://localhost:8888/callback/) as a redirect URI in the settings of your project
+> > Within your `.env` file, put your `CLIENT_ID` and `CLIENT_SECRET`.
+> > Within the settings of your Spotify project, add [http://localhost:8888/callback/](http://localhost:8888/callback/) as a redirect URI in the settings of your project.
 4. Set up OpenAI credentials:
-> Login/sign up to [platform.openai.com](http://platform.openai.com)
-> Go to Personal > View API Keys > Create new secret key
-> Add OPEN_API_KEY={secret key} to the .env file
+> Login/sign up to [platform.openai.com](http://platform.openai.com).
+> Go to Personal > View API Keys > Create new secret key.
+> Add `OPEN_API_KEY={your secret key}` to the .env file.
 > > Your .env file should look like this:
 > > > ![205EF5F2-1575-4DC6-8335-9BE37F05944C_4_5005_c](https://user-images.githubusercontent.com/33337211/226211855-f77fe33d-e95d-487f-9c1b-b67f4d076aee.jpeg)
 5. Run `node app.js` to start the server
