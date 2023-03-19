@@ -3,7 +3,6 @@ HOW IT WORKS
 HOW TO INSTALL/DEPLOY
 
 HOW TO USE THE APP
-![0DFC761E-E345-4050-907A-F63AA3A10171_1_105_c](![Home Page](https://user-images.githubusercontent.com/33337211/226210270-9be740d4-ad0d-43dd-a324-154a51acc9e3.jpeg))
 
 ![6D06B21A-FD0A-4D67-8031-B39D69B90657](https://user-images.githubusercontent.com/33337211/226210250-8238125f-3541-4da5-bc53-be787f17b814.jpeg)
 
