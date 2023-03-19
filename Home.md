@@ -46,4 +46,6 @@ Within the "results" page, each of the tracks within the playlist is displayed i
 
 ![306BF8CF-D918-4B16-8DBE-EC9FE9095440_1_105_c](https://user-images.githubusercontent.com/33337211/226210294-8b1a0263-ea5e-4847-9f4d-58eab2e40aca.jpeg)
 
-![933D14DC-F748-4CFF-829D-5A918BE86044_1_105_c](https://user-images.githubusercontent.com/33337211/226210301-1a3a6f45-efcf-40a3-b980-dc6e18b0758a.jpeg)
+![77787EEB-FF65-4489-9EA1-17FB4DAB7AC6_1_105_c](https://user-images.githubusercontent.com/33337211/226213803-f698ebe2-3105-45af-a747-c5ce37b86cf6.jpeg)
+
+
