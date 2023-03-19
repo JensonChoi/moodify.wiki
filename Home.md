@@ -16,7 +16,7 @@ In order to start the backend locally:
 3. Create a project on the [Spotify Developer Portal](https://developer.spotify.com/dashboard/)
 > Set up Spotify Credentials:
 > > Within your `.env` file, put your `CLIENT_ID` and `CLIENT_SECRET`.
-> > Within the settings of your Spotify project, add [http://localhost:8888/callback/](http://localhost:8888/callback/) as a redirect URI in the settings of your project.
+> > Within the settings of your Spotify project, add [http://localhost:8888/callback/](http://localhost:8888/callback/) as a redirect URI.
 4. Set up OpenAI credentials:
 > Login/sign up to [platform.openai.com](http://platform.openai.com).
 > Go to Personal > View API Keys > Create new secret key.
